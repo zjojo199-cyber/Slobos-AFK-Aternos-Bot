@@ -6,10 +6,11 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Ahmed12ksss.aternos.me",
-    "port": 50062,
-  "version": "26.4.1"
-"try-creative": false
+  "ip": "Ahmed12ksss.aternos.me",
+  "port": 50062,
+  "version": false,
+  "try-creative": false
+},
   },
   "position": {
     "enabled": true,
